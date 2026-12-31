@@ -71,7 +71,107 @@ The front-web median increases from 80.40 MPa in bay 13 to 93.98 MPa in bay 14. 
 
 The [ranking table](../results/critical_bays.csv) includes the runner-up at each location. The [component peaks](../results/component_peaks.csv) and [individual element envelopes](../results/elements.csv) preserve a separate record of local extremes.
 
-## 9.5 Handover to initial sizing
+## 9.5 Local stress envelopes
+
+Figures 9.4–9.11 compare two ways of reading the same 36 direct solutions. The **left** plot calculates stress from each element's mean tensor. The **right** plot retains the most severe integration point in each element. Both methods envelope the cases independently. Select a plot to open it at full resolution.
+
+Red marks compression or tension magnitudes **above 300 MPa** on the covers and stringers, and shear **above 150 MPa** on the spar webs. These are review thresholds. They do not establish failure or reserve factors. The axes and property changes can be compared with the [initial property maps](04-structure.md#44-properties-applied-to-the-mesh).
+
+### 9.5.1 Upper and lower covers
+
+Figure 9.2 shows stress along the local span. The following plots use the minimum principal stress for upper-cover compression and the maximum principal stress for lower-cover tension. The colour scale shows magnitude. The tables retain the stress sign.
+
+| Skin | Element mean (MPa) | Integration point (MPa) | Elements above 300 MPa in magnitude, mean / point |
+|---|---:|---:|---:|
+| Upper, minimum principal | −293.7 | −459.7 | 0 / 15 of 3,827 |
+| Lower, maximum principal | +345.8 | +512.8 | 201 / 324 of 3,199 |
+
+*Figure 9.4 — Upper cover, minimum principal stress in compression.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Upper cover, minimum principal stress in compression, element mean](figures/upper_mean.png)](figures/upper_mean.png) | [![Upper cover, minimum principal stress in compression, integration point](figures/upper_point.png)](figures/upper_point.png) |
+*Figure 9.5 — Lower cover, maximum principal stress in tension.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Lower cover, maximum principal stress in tension, element mean](figures/lower_mean.png)](figures/lower_mean.png) | [![Lower cover, maximum principal stress in tension, integration point](figures/lower_point.png)](figures/lower_point.png) |
+
+Both peaks occur in bay 10 under L12E-AC06-P25, at upper element 11031 and lower element 11046. The upper cover only crosses the review threshold when individual integration points are retained. The lower cover exceeds it over a wider area even after averaging. Inspect the local stress variation at both elements before applying the peak values to panel sizing.
+
+[Upper skin data](../results/upper_principal.csv) · [Lower skin data](../results/lower_principal.csv)
+
+### 9.5.2 Upper and lower stringers
+
+The principal stress plots allow the critical direction to vary. The axial plots resolve the tensor along each beam. Each coloured segment represents the most severe section part on that segment, so the foot, web and free flange do not count as separate stringers.
+
+| Stringer measure | Element mean (MPa) | Integration point (MPa) | Segments above 300 MPa in magnitude, mean / point |
+|---|---:|---:|---:|
+| Upper minimum principal | −273.9 | −289.6 | 0 / 0 of 1,670 |
+| Upper axial compression | −273.9 | −289.4 | 0 / 0 of 1,670 |
+| Lower maximum principal | +336.7 | +362.1 | 118 / 159 of 1,324 |
+| Lower axial tension | +336.0 | +361.6 | 116 / 156 of 1,324 |
+
+*Figure 9.6 — Upper I stringers, minimum principal stress.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Upper I stringers, minimum principal stress, element mean](figures/upper_stringers_principal_mean.png)](figures/upper_stringers_principal_mean.png) | [![Upper I stringers, minimum principal stress, integration point](figures/upper_stringers_principal_point.png)](figures/upper_stringers_principal_point.png) |
+*Figure 9.7 — Upper I stringers, axial compression.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Upper I stringers, axial compression, element mean](figures/upper_stringers_axial_mean.png)](figures/upper_stringers_axial_mean.png) | [![Upper I stringers, axial compression, integration point](figures/upper_stringers_axial_point.png)](figures/upper_stringers_axial_point.png) |
+*Figure 9.8 — Lower T stringers, maximum principal stress.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Lower T stringers, maximum principal stress, element mean](figures/lower_stringers_principal_mean.png)](figures/lower_stringers_principal_mean.png) | [![Lower T stringers, maximum principal stress, integration point](figures/lower_stringers_principal_point.png)](figures/lower_stringers_principal_point.png) |
+*Figure 9.9 — Lower T stringers, axial tension.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Lower T stringers, axial tension, element mean](figures/lower_stringers_axial_mean.png)](figures/lower_stringers_axial_mean.png) | [![Lower T stringers, axial tension, integration point](figures/lower_stringers_axial_point.png)](figures/lower_stringers_axial_point.png) |
+
+The upper peak lies in the foot of S10 in bay 9 (element 12131). The lower peak moves along the foot of S8 from bay 8 for the mean tensor (element 14113) to bay 6 for the integration-point result (element 14104). Both measures identify the same locations under L12E-AC06-P25. The lower stringer review should therefore extend inboard of the WA09 property change.
+
+[Stringer data by section part](../results/stringer_stresses.csv) · [Beam and section register](../WB-02/GFEM/M01L/P04/members.csv)
+
+### 9.5.3 Front and rear spar webs
+
+The local web axes are the projected span direction $u$ and the perpendicular in-plane direction $v$. Direct shear is $|\tau_{uv}|$. Maximum in-plane shear includes the difference between the two normal stresses and corresponds to half the difference between the two in-plane principal stresses.
+
+$$
+\tau_{\max,\mathrm{plane}}=\sqrt{\left(\frac{\sigma_u-\sigma_v}{2}\right)^2+\tau_{uv}^2}
+$$
+
+The calculation uses the two-dimensional stress tensor projected into the web plane. The plots exaggerate the vertical scale. Both spar views run from root to tip.
+
+| Web and measure | Element mean (MPa) | Integration point (MPa) | Bay | Element |
+|---|---:|---:|---:|---:|
+| Front, maximum in-plane | 146.2 | 170.5 | 9 | 9584 |
+| Rear, maximum in-plane | 143.3 | 160.6 | 9 | 9600 |
+| Front, direct | 98.8 | 100.5 | 14 | 9857 |
+| Rear, direct | 92.9 | 98.2 | 9 | 9597 |
+
+*Figure 9.10 — Maximum in-plane shear in the front and rear spar webs.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Maximum in-plane shear in the front and rear spar webs, element mean](figures/spar_maxshear_mean.png)](figures/spar_maxshear_mean.png) | [![Maximum in-plane shear in the front and rear spar webs, integration point](figures/spar_maxshear_point.png)](figures/spar_maxshear_point.png) |
+*Figure 9.11 — Direct shear magnitude in the front and rear spar webs.*
+
+| Element-mean tensor | Integration-point extreme |
+|---|---|
+| [![Direct shear magnitude in the front and rear spar webs, element mean](figures/spar_direct_mean.png)](figures/spar_direct_mean.png) | [![Direct shear magnitude in the front and rear spar webs, integration point](figures/spar_direct_point.png)](figures/spar_direct_point.png) |
+
+All four extrema occur under L12E-AC06-P25. Nine front-web elements and two rear-web elements exceed 150 MPa in maximum in-plane shear at integration points. No direct shear value reaches that threshold. On the front spar, the maximum in-plane value identifies combined stress in bay 9, while the largest direct shear occurs in bay 14. Use the direct component for the shear-flow comparison in Section 9.3 and recover the simultaneous normal stresses for a combined panel check.
+
+[Spar web data](../results/spar_shear.csv)
+
+The four linked data sets identify the governing case for each measure and the integration point for each local peak. The [full reproduction run](../../README.md#solve-the-worked-example-or-all-cases) regenerates these tables and all 16 plots from the solver output.
+
+## 9.6 Handover to initial sizing
 
 Retain this release as the comparison point. Establish material specifications, load levels and failure criteria before calculating reserve factors. Recover simultaneous panel loads from the original cases, including compression and shear, then assess skin stability, stringer crippling and column behaviour, cap strength and web buckling. Review the attachment geometry separately before assigning local fitting allowables.
 

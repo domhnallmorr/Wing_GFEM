@@ -80,7 +80,7 @@ def main():
         r=cases[cid]
         np.testing.assert_allclose([u,vm],[float(r['WA27_up_mm']),float(r['max_element_mean_VM_MPa'])],rtol=0,atol=.01)
     if not selected:
-        for step in ['envelope','map','linearity']:
+        for step in ['envelope','map','linearity','upper','lower','stringers','spars']:
             run(gf/f'l12_{step}.py')
         for table in ['bays.csv','pins.csv']:
             a,b=read(ref/table),read(rec.out/table)

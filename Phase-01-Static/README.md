@@ -18,6 +18,8 @@
 
 ![Cover axial stress envelopes across 36 cases](report/figures/covers.png)
 
+[Cover, stringer and spar stress comparisons](report/09-results.md#95-local-stress-envelopes) · [Spar shear data](results/spar_shear.csv) · [Stringer stress data](results/stringer_stresses.csv)
+
 ## File guide
 
 | Record | Purpose |
