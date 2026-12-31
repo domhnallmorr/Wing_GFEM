@@ -1,0 +1,4 @@
+# Preserve byte-exact input manifests on checkout.
+* -text
+*.png binary
+*.npz binary
