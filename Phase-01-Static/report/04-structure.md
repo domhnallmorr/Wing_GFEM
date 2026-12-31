@@ -50,6 +50,34 @@ For family 1 the upper area is $3.5(40+40+30)=385$ mm². The lower area is $3.5(
 
 At WA09 the lower gauge falls by 13.3%, the individual stringer area falls by 22.1% and each cap area falls from 960 to 600 mm². Several stiffness changes therefore coincide. The next gauge break, at WA14, retains family 2. These two locations provide useful comparisons in [Chapter 9](09-results.md).
 
+## 4.4 Properties applied to the mesh
+
+![Bay-by-bay shell thicknesses, stringer sections and spar cap properties](figures/initial_properties.png)
+
+*Figure 4.4 — Initial properties by bay. The vertical markers identify the start of each new property zone.*
+
+The shell and beam section cards in the [powered example deck](../example.inp) supply the plotted dimensions. Each stringer area is the sum of its rectangular beam parts on a single segment. The skin is excluded. The [bay table](../results/initial_properties.csv) gives the values used for comparison with the [stress results](09-results.md).
+
+![Thickness of the upper and lower cover shells including the gear extension](figures/initial_covers.png)
+
+*Figure 4.5 — Cover thickness on the right wing. Both plots use the same colours for equal gauges.*
+
+The upper cover is 1 mm thicker than the lower cover throughout the main box. The gear extension retains 8.5 mm above and 7.5 mm below. Its shell assignments follow the component boundary, so applying the main box schedule by span coordinate alone would give the wrong gauge in part of the extension.
+
+![Upper I and lower T stringer area and runouts](figures/initial_stringers.png)
+
+*Figure 4.6 — Individual stringer areas and runouts. Each trace follows the beam reference path.*
+
+The number of active stringers varies within each section family. For example, the interrupted lower runs leave a gap inboard even though the area of each remaining stringer is still 385 mm². A comparison of total stiffening area at a cut must account for both the number of intersected members and the area of each one.
+
+![Spar web shell thickness and main rib thickness](figures/initial_webs.png)
+
+*Figure 4.7 — Front and rear spar web gauges and main rib gauges.*
+
+The rear spar web is 0.5 mm thicker than the front web in bays 5–8. The two gauges coincide elsewhere. At WA14 both webs reduce from 5 to 4 mm while the caps remain 60 × 10 mm. This provides a useful comparison with WA09, where the caps and webs change together.
+
+Run [properties.py](../properties.py) to regenerate Figures 4.4–4.7 and the bay table from the released deck and member register.
+
 ---
 
 [← Chapter 3](03-mass.md) · [Contents](../README.md) · [Chapter 5 →](05-model.md)
