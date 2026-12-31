@@ -1,0 +1,4 @@
+family,zones,cap_width,cap_depth,I_foot,I_web,I_flange,I_wall,T_foot,T_web,T_wall
+1,12,80,12,40,40,30,3.5,40,70,3.5
+2,34,60,10,35,40,25,3,40,60,3
+3,5,40,8,30,35,25,2.5,40,50,2.5

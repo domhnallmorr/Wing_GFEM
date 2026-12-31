@@ -1,0 +1,11 @@
+{
+  "gear_skew_deg": 30,
+  "pintle_shift_mm": 0,
+  "pintle_drop_mm": 175,
+  "forward_offset_mm": 105,
+  "aft_width_mm": 58,
+  "jack_fraction": 0.45,
+  "bracket_projection_mm": 125,
+  "spigot_offset_mm": 140,
+  "aft_fraction": 0.82
+}

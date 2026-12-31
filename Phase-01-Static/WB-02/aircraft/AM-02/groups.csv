@@ -1,0 +1,7 @@
+group,sta_m,z_m,payload_share
+forward_cabin,8,-1.65,0.25
+centre_cabin,16,-1.65,0.30
+aft_cabin,24,-1.65,0.25
+forward_hold,9,-0.15,0.10
+aft_hold,24.5,-0.15,0.10
+centre_tank,15.5,0,0

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.frd
+*.12d
+*.sta
+*.cvg
+*.dat
+*.log
+spooles.out
+ccx.local
+wing-v01-*/
+.DS_Store
+Thumbs.db

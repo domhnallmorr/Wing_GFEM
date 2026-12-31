@@ -1,0 +1,8 @@
+{
+  "aircraft/frozen/AM-01/components.csv": "235a7fe548a3da4dc87e654511091dd2ac161950ba1e63f780cff90794791eaa",
+  "aircraft/frozen/AM-01/mass_side.pdf": "4cdcc6e06831e721c33bce5af8972b968a800d1c62f1e370372830a121ab7008",
+  "aircraft/frozen/AM-01/README.md": "64b7c7ecc476a4c32877ee543d741cea0410e04ec31e5fc0aca91b458fe90907",
+  "aircraft/frozen/AC-01/manifest.json": "557afee05c499657cd05c1641fbfd7546a24942e4dda793f9aa4075346b4adf1",
+  "aircraft/frozen/AG-01/manifest.json": "9bcf13f9b1dfd54e460923beae5882eab81d9075d31221c128dced5b9486d999",
+  "mass_model/frozen/M01/manifest.json": "eb9c67f879a6422f46bd09742d652b640acf90d60746ab51cdeecd7479fc56bd"
+}

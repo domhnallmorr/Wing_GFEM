@@ -1,0 +1,7 @@
+case_id,description,payload_kg,wing_pair_fuel_kg,centre_fuel_kg,zero_fuel_kg,gross_kg
+AC01,Light aircraft,0,3000,0,42000,45000
+AC02,Zero-fuel boundary,20500,0,0,62500,62500
+AC03,Nominal flight,15000,8000,0,57000,65000
+AC04,Maximum landing,20500,3500,0,62500,66000
+AC05,Maximum take-off with maximum payload,20500,11748,2752,62500,77000
+AC06,Maximum take-off with full fuel,16252,11748,7000,58252,77000

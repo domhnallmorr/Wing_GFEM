@@ -1,0 +1,40 @@
+{
+  "config": {
+    "revision": "L12",
+    "baseline": "L11",
+    "thrust_per_engine_N": 108400.0,
+    "thrust_reference": "https://www.easa.europa.eu/sites/default/files/dfu/TCDS%20EASA%20E.003%20issue%2006.pdf",
+    "wing_drag_fraction": 0.5,
+    "wing_drag_distribution": "projected area at ruled quarter chord",
+    "nonwing_drag_line": "AG-01 body axis, through aircraft CG in X"
+  },
+  "flight": {
+    "tas_m_s": 150.0,
+    "rho_kg_m3": 1.225,
+    "profiles": [
+      "sc20414",
+      "sc20412",
+      "sc20410"
+    ],
+    "cm_quarter": [
+      -0.1,
+      -0.09,
+      -0.08
+    ]
+  },
+  "baseline": "L11",
+  "sha256": {
+    "external_loads/config/L12.toml": "cb40af9a1874e85c1b0e9232609265e01ed62aa52d4526b7931e40de930399db",
+    "aircraft/frozen/AG-01/geometry.toml": "3753db0ec55538e715f904505f68c3e2649549b00cb4481ca141e6ef2f82cf44",
+    "aircraft/AM-02/cg.csv": "d818fa93570d9a020b8c16135ef62bf241961c7c5b94773be5b19508a277910c",
+    "external_loads/config/L02.toml": "ad6c418e435bc70e5227ce34042198119e5ef2323b1325964054b5f21bee458e",
+    "external_loads/runs/L08/balance.csv": "ac65498069795d7af191eafae669fb3707b2b832cc76118793774c9d0708a06c",
+    "external_loads/src/l12.py": "317c3b80e79c6b2cdcdead4ed0c5dd1ee263a9caf80d0f301cc8532d5394ece0",
+    "external_loads/src/generate.py": "d578e0d521a4f17a49beaecb0f827761406c8e959c3c2275e2a38abaaebfcb2a",
+    "external_loads/runs/L11/cases.json": "c2b6b35bd98f7d64b7a011602a20909e9df0189d3443ee796ac45c6efdad6090",
+    "external_loads/runs/L11/applied.csv": "fe01314a7b759075c5e1684237d391ec44f900c2b952b88df298118c538f6147",
+    "external_loads/runs/L11/cuts.csv": "987cfb9bd222ef6e6e514058e5e93d877493be33b4ba8cee0b86b65cf82ce647",
+    "external_loads/runs/L11/stations.csv": "6ccd1372ba9fc473e56bcc334ea9f5f58b6ab7981dffc5a154a9adbb8c82a212",
+    "external_loads/runs/L11/balance.csv": "1f6cde9654e92b0c7f6b571310c1643708d2b6421d1e31fcb04eeef7236c3371"
+  }
+}

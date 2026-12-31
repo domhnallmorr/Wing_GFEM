@@ -1,0 +1,39 @@
+{
+  "revision": "M01",
+  "python": "3.12.2",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "matplotlib": "3.9.0"
+  },
+  "sha256": {
+    "mass_model/assumptions.json": "9fb4c4acf42850550f4f508adaab10a639394f2257384df8dffaef81c80725c6",
+    "mass_model/check_mass.py": "bbdeba73930cba1808d8623ae83002242ecf5c709950fed4b296b6fc15364348",
+    "mass_model/ledger.csv": "de9d631c204d0089c7354f8b6c2c681dfcfafaf2a3c7a5f9bf07f9819d8cb19c",
+    "mass_model/model.py": "1b61e491cdac6bd2a6934b38ce910a7fbbd9821836954c93adb882554753be86",
+    "mass_model/overview.png": "954722bf32953da1ed62755cc66443397e05ecfe826581d4ffb23a6bba68011c",
+    "mass_model/README.md": "a360b6db7b7c1f82e673432114649a55b37ccc00e3b4f115a3ca43b0acd9dfff",
+    "mass_model/right_bays.csv": "dbcc8725448fb7048049ebe8c58e3cb1a0665b0760e77f86c26c57df7188c040",
+    "mass_model/secondary_right.csv": "9467736ee0a35a768b3ccf802b524c7e4a4322f771ed796e9465c28d62f6d3b6",
+    "mass_model/states.csv": "26403dbb71979ab12e46f5abe0c3e880f2e122d0e120b57c97451b18a462fc57",
+    "mass_model/systems.png": "582192b1bbb7baeb0a2a464790d07fcde8419f04acbf3904e8d39e44a07bb910",
+    "mass_model/systems_right.csv": "e7310625a38b72061a3356c8963d25d1e952be4b2926df975051dea79cdf8871",
+    "mass_model/tank_bays.csv": "555f4549e2cb883aa5ca58fb0b1d1189c90acc9bfd6d37be6f4d9a9ad3cf8044",
+    "mass_model/frozen/S01/assumptions.json": "abeed1498ff0d58ec258c962045f4d04efe7725f8932b5cd3a8d07c1f849daab",
+    "mass_model/frozen/S01/distribution.csv": "9203c0f0d982896cf10aac95950d65bec08a4c6af9dc98f6f5cd51867df21fe5",
+    "mass_model/frozen/S01/model.py": "6846989888b44eb0c0d9f271a3442ee1f8f02092cd05ac245ddef67e61521c47",
+    "mass_model/frozen/S01/README.md": "c9d0c8ebb9498835fb1d234ea5d9c75b51c7eb4082a098b1e6625916707d0168",
+    "mass_model/frozen/S01/secondary_right.csv": "9467736ee0a35a768b3ccf802b524c7e4a4322f771ed796e9465c28d62f6d3b6",
+    "mass_model/frozen/S01/states.csv": "21fc947e9e69cc178d0f076bf49ee3e7eff78e3b57b31ca3e764700bd912b96d",
+    "mass_model/frozen/SYS01/assumptions.json": "6959d7966ac766defdabe9e99814074da12d1bac9e9d89248b9f033ed887fc9b",
+    "mass_model/frozen/SYS01/distribution.csv": "d21577c921e5d758f259e2a7b5f3002b310ca8da4d57ac4a8e256a460e377bdd",
+    "mass_model/frozen/SYS01/systems.png": "582192b1bbb7baeb0a2a464790d07fcde8419f04acbf3904e8d39e44a07bb910",
+    "mass_model/frozen/SYS01/systems_right.csv": "e7310625a38b72061a3356c8963d25d1e952be4b2926df975051dea79cdf8871",
+    "GFEM/M01L/P04/P04.inp": "938993d0ffc5d5e698263c3ab612255570173dfe44b8b3d668b5fc6693cc9a61",
+    "GFEM/M01L/P04/mass/elements.csv": "869588c5328a33a0c0037e56813fdb69a52a24db24b0218e5f1e443e488cdcac",
+    "GFEM/M01L/P04/mass/assembly.csv": "89245168f7619f0f08fa8a21f2f954976b82b96e437a26e54394f8865ac73bd1",
+    "GFEM/M01L/P04/stations.csv": "6b0052b7dad824764ef7191105615f47fc77dce941fcabc7947f94c152772ae3",
+    "GFEM/frozen/I02/interfaces.csv": "ef739291662e07cdea909d08dfd49e1fafe9ac8cb453f484323c14548f7cf28a",
+    "GFEM/frozen/I02/stations.csv": "03a5cc551fe224b67f0006c0790ab62ca29a5b612af3d713c3462102832a4d37"
+  }
+}

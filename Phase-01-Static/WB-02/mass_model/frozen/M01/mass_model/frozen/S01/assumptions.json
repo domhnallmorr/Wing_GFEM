@@ -1,0 +1,13 @@
+{
+  "engine_pylon": {"kg": 3000, "offset_from_front_brackets_mm": [1500,0,1200]},
+  "main_gear": {"kg": 1200, "offset_from_pintles_mm": [0,-1200,0]},
+  "secondary_structure_kg_per_side": 1250,
+  "secondary_structure": {
+    "leading_edge": {"kg": 432, "chord_fraction": 0.10},
+    "trailing_edge": {"kg": 790, "chord_fraction": 0.82},
+    "wingtip": {"kg": 28, "chord_fraction": 0.50}
+  },
+  "systems_kg_per_side": 300,
+  "fuel": {"first_rib": 2, "last_rib": 24, "usable_fraction": 0.85, "density_kg_m3": 800},
+  "fill_fractions": {"dry": 0, "low": 0.1, "mid": 0.5, "high": 1.0}
+}

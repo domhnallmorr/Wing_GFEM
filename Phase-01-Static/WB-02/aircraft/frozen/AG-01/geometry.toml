@@ -1,0 +1,26 @@
+revision = "AG-01"
+aircraft = "AC-01"
+wing = "WB-02"
+planform = "L02"
+mass_model = "M01"
+# SI units, STA increases aft from the nose. X = nose_x_m - STA.
+[body]
+nose_x_m = 13.630
+length_m = 37.570
+width_m = 3.950
+axis_z_m = -1.000
+
+[horizontal_tail]
+quarter_mac_sta_m = 33.250
+z_m = -2.000
+span_m = 12.450
+gross_area_m2 = 31.0
+taper = 0.40
+quarter_chord_sweep_deg = 28.0
+dihedral_deg = 0.0
+
+[thrust]
+abs_y_m = 5.7805
+z_m = 0.9261565
+height_status = "provisional"
+direction = "+X"

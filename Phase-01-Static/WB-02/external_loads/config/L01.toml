@@ -1,0 +1,12 @@
+revision = "L01"
+mass_revision = "M01"
+
+[ellipse]
+mass_kg = 65000
+span_m = 34.1
+g_m_s2 = 9.81
+strips = 64
+
+[weight]
+g_m_s2 = 9.80665
+states = ["dry","low","mid","high"]

@@ -1,0 +1,9 @@
+revision = "L02"
+mass_kg = 65000
+g_m_s2 = 9.80665
+n = 1.0
+# WB-02/README.md ruled quarter-chord line, metres
+y_m = [0.0, 6.3403, 16.9635]
+aft_m = [0.0, 3.3006, 8.8306]
+chord_m = [7.0518, 3.7584, 1.4958]
+rise_m = [0.0, 0.5547, 1.4841]

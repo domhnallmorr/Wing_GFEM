@@ -1,0 +1,10 @@
+reference,x_m,y_m,z_m,intended_host,basis
+Forward,-3.358044,3.825,-0.316829,RIB4 REARINNER,"R4 fitting, pin offsets assumed"
+Fork,-4.421907,3.825,-0.316829,GEARRIB FALSESPAR,R5 extension intersected with provisional axis
+Stay,-3.106981,2.568,-0.094317,RIB2 REARINNER,"Fig 07 inboard, ATA 57 R2, assumed offsets"
+Actuator,-3.063183,2.8857,-0.308911,REARINNER_R2_R3,"bay known, fraction and height assumed"
+Front7,-1.893406,5.626,-0.255129,FRONTSPAR RIB7,"front spar lower corner, bracket datum"
+Front8,-2.0419329999999998,5.935,-0.292558,FRONTSPAR RIB8,"front spar lower corner, bracket datum"
+Spigot,-2.107669,5.7805,-0.269257,LOWER_RB07 FRONTSPAR,"behind front brackets, offset assumed"
+RearLug,-3.592155,5.8051,-0.360058,LOWER_RB07 RIB7 RIB8,"rib interpolation, chord fraction assumed"
+Fairing,-4.207615,5.8051,-0.49273700000000004,FALSESPAR,"false spar, Y assumed"

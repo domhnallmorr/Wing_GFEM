@@ -1,0 +1,14 @@
+{
+  "pocket_width": 640,
+  "pocket_height": 305,
+  "pocket_depth": 65,
+  "return_run": 45,
+  "centre_below_mid": 38,
+  "bearing_below_centre": 45,
+  "front_standoff": 105,
+  "stay_spacing": 128,
+  "stay_standoff": 130,
+  "stay_down_fraction": 0.79,
+  "wx_scale": 1.0,
+  "diagonal_target": "OuterJack"
+}

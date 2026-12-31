@@ -1,0 +1,9 @@
+revision = "L12"
+baseline = "L11"
+# CFM56-5B4 reference-condition MCT, EASA E.003 Issue 06, section III.6.2.
+thrust_per_engine_N = 108400.0
+thrust_reference = "https://www.easa.europa.eu/sites/default/files/dfu/TCDS%20EASA%20E.003%20issue%2006.pdf"
+# Provisional drag allocation, not an aerodynamic performance prediction.
+wing_drag_fraction = 0.5
+wing_drag_distribution = "projected area at ruled quarter chord"
+nonwing_drag_line = "AG-01 body axis, through aircraft CG in X"

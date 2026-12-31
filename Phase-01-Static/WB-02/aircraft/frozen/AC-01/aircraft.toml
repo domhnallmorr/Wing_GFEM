@@ -1,0 +1,40 @@
+revision = "AC-01"
+reference_case = "AC03"
+g_m_s2 = 9.80665
+mass_model = "M01"
+planform = "L02"
+
+[mass_kg]
+operating_empty = 42000
+max_payload = 20500
+max_zero_fuel = 62500
+max_landing = 66000
+max_takeoff = 77000
+reference = 65000
+min_study_flight = 45000
+
+[fuel]
+wing_pair_kg = 11748
+centre_kg = 7000
+total_kg = 18748
+fill_order = ["wing_pair", "centre"]
+burn_order = ["centre", "wing_pair"]
+wing_distribution = "M01 uniform bay fill, left-right symmetric"
+
+[cg]
+study_percent_mac = [15, 20, 25, 30, 35]
+initial_percent_mac = [15, 25, 35]
+nominal_percent_mac = 25
+y_m = 0.0
+z_m = -0.75
+vertical_provisional = true
+
+# Whole aircraft about AC03 nominal CG, body axes. Replace before dynamic use.
+[inertia_kg_m2]
+provisional = true
+Ixx = 1300000
+Iyy = 4500000
+Izz = 5500000
+Ixy = 0
+Ixz = 0
+Iyz = 0
