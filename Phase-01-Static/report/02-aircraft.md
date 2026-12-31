@@ -1,4 +1,4 @@
-[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 2 of 9
+[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 2 of 10
 
 # 2. Aircraft definition
 

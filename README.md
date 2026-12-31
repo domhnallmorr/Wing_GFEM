@@ -1,22 +1,32 @@
 # Wing GFEM
 
-**Phase 1 · Initial static assessment and sizing · v0.1 · Unsized baseline**
+**Phase 1 · Initial static assessment and sizing · Complete**
 
 How does a 77 tonne aircraft produce 4.10 MN m of bending at one wing root, and why does the largest typical cover stress occur in bay 9? This engineering case study follows a powered manoeuvre from aircraft trim to the response of a 19,585-element wing box.
 
 ![Right wing shell model showing the spars, ribs, gear extension and fitting web](Phase-01-Static/report/figures/wing.png)
 
-[Read from Chapter 1](Phase-01-Static/report/01-introduction.md) · [Browse all nine chapters](Phase-01-Static/README.md) · [View the results](Phase-01-Static/report/09-results.md) · [Open the example deck](Phase-01-Static/example.inp)
+[Read from Chapter 1](Phase-01-Static/report/01-introduction.md) · [Browse all ten chapters](Phase-01-Static/README.md) · [Chapter 10 - Initial sizing](Phase-01-Static/report/10-sizing.md) · [Revised GFEM](Phase-01-Static/sizing/L12E-AC06-P25.inp) · [Original deck](Phase-01-Static/example.inp)
 
 | Study | Status |
 |---|---|
 | Aircraft, mass and structural definition | Frozen for v0.1 |
 | Powered manoeuvres | 36 direct linear static solutions |
 | Verification | 972 wing station comparisons passed |
-| Initial sizing | Open, beginning with cover and web demand |
+| Initial sizing | Lower skin and stringers resized in bays 9-11 at fixed L12 loads |
 | Dynamics and additional loading | Outside this release |
 
 WB-02 is a generic A320-class learning model. The fixed root, prescribed lift distributions, assumed thrust and drag split and generic aluminium properties limit its use. No aircraft-specific performance, design allowables or certification margins are established.
+
+## Phase 1 closing model
+
+The [revised GFEM](Phase-01-Static/sizing/L12E-AC06-P25.inp) carries the same powered +2.5g load as the original example. The additional 11.83 kg per wing is recorded separately pending the next mass and trim update. [Chapter 10](Phase-01-Static/report/10-sizing.md) compares both models and identifies the remaining local peaks.
+
+With the dependencies below installed, generate all 36 revised decks and verify the worked input without a solver.
+
+~~~powershell
+python Phase-01-Static/sizing/rebuild.py
+~~~
 
 ## Reproduce the baseline
 

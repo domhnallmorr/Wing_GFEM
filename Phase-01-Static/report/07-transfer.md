@@ -1,4 +1,4 @@
-[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 7 of 9
+[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 7 of 10
 
 # 7. Applying the loads to the GFEM
 

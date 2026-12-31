@@ -18,6 +18,7 @@ These entries trace the modelling decisions that affect interpretation of v0.1. 
 | P04 fittings | Replace broad attachment patches with physical triangular plates and place the rear pin at half local box chord. | Pin loads depend on geometry. Local fitting stresses also depend on plate stiffness. |
 | L12 | Apply 108.4 kN per engine through the ERP and balance with drag. Split drag equally between wing and remaining aircraft as a provisional assumption. | Test other thrust settings and drag allocations before extending the envelope. |
 | v0.1 | Keep a fixed root and solve all 36 cases directly. Compare against linear combinations of five independent cases. | Recheck geometric nonlinearity and centre-box compliance before interpreting large movements as flight deflections. |
+| Phase 1 closeout | Extend the lower cover gauge and T section through bay 11 at fixed L12 loads. | [Chapter 10](report/10-sizing.md) records the local peaks and mass increment to carry into the next trim calculation. |
 
 ## Baseline to preserve
 

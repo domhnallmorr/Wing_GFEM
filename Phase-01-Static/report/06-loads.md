@@ -1,4 +1,4 @@
-[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 6 of 9
+[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 6 of 10
 
 # 6. External loads and trim
 

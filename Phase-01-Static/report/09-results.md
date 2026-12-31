@@ -1,4 +1,4 @@
-[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 9 of 9
+[Phase 1](../README.md) · WB-02 / v0.1 · Chapter 9 of 10
 
 # 9. Initial static results
 
@@ -175,8 +175,8 @@ The four linked data sets identify the governing case for each measure and the i
 
 Retain this release as the comparison point. Establish material specifications, load levels and failure criteria before calculating reserve factors. Recover simultaneous panel loads from the original cases, including compression and shear, then assess skin stability, stringer crippling and column behaviour, cap strength and web buckling. Review the attachment geometry separately before assigning local fitting allowables.
 
-After any gauge or profile change, update stiffness and mass together, repeat trim and all 36 analyses, and compare mass, deflection, governing cases and reserve factors with this baseline. Chapter 10 will record that iteration.
+[Chapter 10](10-sizing.md) compares a local gauge and profile change under the same 36 loads. The mass and trim update belongs to the next load revision.
 
 ---
 
-[← Chapter 8](08-verification.md) · [Contents](../README.md) · [Decision log](../decisions.md)
+[← Chapter 8](08-verification.md) · [Contents](../README.md) · [Chapter 10 →](10-sizing.md)
